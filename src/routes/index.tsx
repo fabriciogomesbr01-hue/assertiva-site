@@ -52,7 +52,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { WhatsAppFloat, WhatsAppLink, waButton } from "@/components/site/WhatsAppButton";
 import { COMPANY, SITE_URL, telHref, track } from "@/lib/company";
 
-const TITLE = "Recuperação de Crédito e Cobrança Extrajudicial | Assertiva";
+const TITLE = "Assertiva Recuperação de Crédito | Cobrança Extrajudicial";
 const DESCRIPTION =
   "Recuperação de crédito e cobrança extrajudicial para empresas, bancos e cooperativas. Mais de 20 anos, cobrança humanizada e remuneração por êxito.";
 
